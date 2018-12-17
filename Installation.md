@@ -10,4 +10,6 @@
 
 เข้าลิงก์ [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) เพื่อดาวน์โหลด Software และทำการ Install
 
-เมื่อ Install เสร็จสิ้น ให้สร้าง Schema ชื่อ parking และ Import ไฟล์ในโฟลเดอร์ database เข้า parking โดยใช้ฟังก์ชัน Data Import/Restore
+เมื่อ Install เสร็จสิ้น ให้สร้าง Schema ชื่อ parking และ Import ไฟล์ในโฟลเดอร์ database เข้า parking
+
+โดยใช้ฟังก์ชัน Data Import/Restore
